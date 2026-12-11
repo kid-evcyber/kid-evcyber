@@ -27,7 +27,7 @@
 ## Featured Work | 代表性研究与实践
 
 ### Norma-EV_Cyber（核心源码私有研发中）
-基于 **FGS-Graph（Facts / Goals / Steps）** 与 **Decide / Execute / BlindSpot Auditor** 三层解耦架构的多智能体安全分析与评测平台。
+面向**全领域通用漏洞挖掘**的自研多智能体编排平台（覆盖 Web 与业务逻辑、白盒源码审计、二进制/逆向、密码协议、云与容器边界、合规赏金研究及安全基准评测），采用 **FGS-Graph（Facts / Goals / Steps）** 与 **Decide / Execute / BlindSpot Auditor** 三层解耦架构。
 
 - 脱敏架构白皮书、评测方法论与官方基准实证截图见公开文档仓：👉 **[sec-agent-eval-notes](https://github.com/kid-evcyber/sec-agent-eval-notes)**
 
