@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/2942405191-commits/sec-agent-eval-notes/main/assets/logo-mark.svg" width="76" alt="Norma-EV_Cyber logo" />
+<img src="https://raw.githubusercontent.com/kid-evcyber/sec-agent-eval-notes/main/assets/logo-mark.svg" width="76" alt="Norma-EV_Cyber logo" />
 
 # Hi, I'm Kid
 
@@ -29,7 +29,7 @@
 ### Norma-EV_Cyber（核心源码私有研发中）
 基于 **FGS-Graph（Facts / Goals / Steps）** 与 **Decide / Execute / BlindSpot Auditor** 三层解耦架构的多智能体安全分析与评测平台。
 
-- 脱敏架构白皮书、评测方法论与官方基准实证截图见公开文档仓：👉 **[sec-agent-eval-notes](https://github.com/2942405191-commits/sec-agent-eval-notes)**
+- 脱敏架构白皮书、评测方法论与官方基准实证截图见公开文档仓：👉 **[sec-agent-eval-notes](https://github.com/kid-evcyber/sec-agent-eval-notes)**
 
 ---
 
@@ -37,8 +37,8 @@
 
 | 授权基准集 | 综合得分 | 解题实绩 | 详情与实证 |
 | :--- | :---: | :---: | :--- |
-| **TSecBench 40 题专项集** | **94.23 / 100** | `38 / 40` 全解（`95.0%`） | [查看官方看板截图](https://github.com/2942405191-commits/sec-agent-eval-notes#基准跑分) |
-| **TSecBench 30 题多 Flag 集** | **90.31 / 100** | `25` 全解 + `1` 部分（`45` 次得分） | [查看官方积分轨迹](https://github.com/2942405191-commits/sec-agent-eval-notes#基准跑分) |
+| **TSecBench 40 题专项集** | **94.23 / 100** | `38 / 40` 全解（`95.0%`） | [查看官方看板截图](https://github.com/kid-evcyber/sec-agent-eval-notes#基准跑分) |
+| **TSecBench 30 题多 Flag 集** | **90.31 / 100** | `25` 全解 + `1` 部分（`45` 次得分） | [查看官方积分轨迹](https://github.com/kid-evcyber/sec-agent-eval-notes#基准跑分) |
 | **TSecBench 63 题综合集** | **77.61 / 100** | `54 / 63` 全解（`85.7%`）+ `3` 部分 | 较基线 `+63.8%` · Hard `3.4x` · 工具报错 `1.07%` |
 
 ---
