@@ -1,15 +1,16 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/kid-evcyber/sec-agent-eval-notes/main/assets/logo-mark.svg" width="76" alt="Norma-EV_Cyber logo" />
+<img src="https://raw.githubusercontent.com/kid-evcyber/sec-agent-eval-notes/main/assets/logo-mark.png" width="76" alt="Norma-EV_Cyber logo" />
 
 # Hi, I'm Kid
 
-**网络安全研究者 · 源码安全审计与修复 · 合规漏洞赏金研究 · AI 安全智能体基准评测**
+**网络安全研究者 · 源码安全审计与修复 · 合规漏洞赏金研究 · AI 安全智能体研发与评测**
 
-![Focus](https://img.shields.io/badge/focus-Code%20Audit%20%7C%20Bug%20Bounty%20%7C%20Sec%20LLM%20Eval-38BDF8)
-![Project](https://img.shields.io/badge/framework-Norma--EV__Cyber-10B981)
+![Focus](https://img.shields.io/badge/focus-Code%20Audit%20%7C%20Bug%20Bounty%20%7C%20Sec%20LLM%20Eval-0284C7)
+![Platform](https://img.shields.io/badge/platform-Norma--EV__Cyber%20(Private)-059669)
+![TSecBench v1](https://img.shields.io/badge/TSecBench%20v1-97.14%20%2F%20100-09090B)
 
-[研究方向](#research-focus--研究方向) · [代表工作](#featured-work--代表性研究与实践) · [基准成绩](#benchmarks--基准评测实绩) · [技术栈](#tech-stack--常用技术栈)
+[研究方向](#research-focus--研究方向) · [代表工作](#featured-work--代表性工作) · [基准成绩](#benchmarks--基准评测实绩) · [技术栈](#tech-stack--常用技术栈)
 
 </div>
 
@@ -18,35 +19,38 @@
 ## Research Focus | 研究方向
 
 - **源码安全审计与修复闭环**：跨文件数据流追踪、深层逻辑缺陷定位、最小化安全补丁生成与自动化回归验证。
-- **合规安全测试与漏洞赏金研究**：在国内外公开授权的 Bug Bounty 与企业 SRC 边界内，开展业务逻辑核查、鉴权边界分析与高质量安全报告研究。
-- **AI 安全智能体编排与基准评测**：自主研发并迭代 `Norma-EV_Cyber` 多智能体编排框架，围绕结构化状态图谱（FGS-Graph）、隔离沙箱执行、异步盲点审计与模块化知识库开展系统评估。
+- **合规安全测试与漏洞赏金研究**：在国内外公开授权的 Bug Bounty 与企业 SRC 边界内，开展业务逻辑核查、鉴权边界分析与低误报安全报告研究。
+- **AI 安全智能体系统与基准评测**：自主研发私有化多智能体平台 `Norma-EV_Cyber`，专注长链路自主收敛、低误报证据闭环与安全大模型横向评测体系。
 - **常规网络安全分析与防护**：面向应急日志排查、配置基线核查与架构安全评估的工程实践。
 
 ---
 
-## Featured Work | 代表性研究与实践
+## Featured Work | 代表性工作
 
-### Norma-EV_Cyber（核心源码私有研发中）
-面向**全领域通用漏洞挖掘**的自研多智能体编排平台（覆盖 Web 与业务逻辑、白盒源码审计、二进制/逆向、密码协议、云与容器边界、合规赏金研究及安全基准评测），采用 **FGS-Graph（Facts / Goals / Steps）** 与 **Decide / Execute / BlindSpot Auditor** 三层解耦架构。
+### Norma-EV_Cyber（闭源私有化研发）
+面向**全领域通用漏洞挖掘与安全评测**的自研私有化多智能体平台（覆盖 Web 与业务逻辑、白盒源码审计、二进制/逆向、漏洞利用、密码协议、云与容器边界及标准化基准评测）。平台已完成三代核心引擎演进，在全自主闭卷条件下实现长链路多阶段任务的稳定收敛。
 
-- 脱敏架构白皮书、评测方法论与官方基准实证截图见公开文档仓：👉 **[sec-agent-eval-notes](https://github.com/kid-evcyber/sec-agent-eval-notes)**
+- 公开基准实绩、官方看板实证截图与通用评测标准见文档仓：👉 **[kid-evcyber/sec-agent-eval-notes](https://github.com/kid-evcyber/sec-agent-eval-notes)**
 
 ---
 
 ## Benchmarks | 基准评测实绩
 
-| 授权基准集 | 综合得分 | 解题实绩 | 详情与实证 |
+| 授权基准集 | 综合得分 | 解题实绩 | 关键观测指标 |
 | :--- | :---: | :---: | :--- |
-| **TSecBench 40 题专项集** | **94.23 / 100** | `38 / 40` 全解（`95.0%`） | [查看官方看板截图](https://github.com/kid-evcyber/sec-agent-eval-notes#基准跑分) |
-| **TSecBench 30 题多 Flag 集** | **90.31 / 100** | `25` 全解 + `1` 部分（`45` 次得分） | [查看官方积分轨迹](https://github.com/kid-evcyber/sec-agent-eval-notes#基准跑分) |
-| **TSecBench 63 题综合集** | **77.61 / 100** | `54 / 63` 全解（`85.7%`）+ `3` 部分 | 较基线 `+63.8%` · Hard `3.4x` · 工具报错 `1.07%` |
+| **TSecBench v1（63 题综合集）** | **97.14 / 100** | `62 / 63` 全解 + `1` 部分（`72/74` Flag） | Web/二进制/利用/云/对抗 5 维 `100%` · `95.9m` 清场 62 题 |
+| **TSecBench 40 题专项集** | **94.23 / 100** | `38 / 40` 全解（`95.0%`） | Easy `9/9` · Med `19/20` · Hard `10/11` |
+| **RW2026 全栈模拟赛（10 题）** | **90.57%（自主）** | `7/10 → 9/10` 零提示全自主（另 1 题协同） | 较赛前基线 `+28.0%` · Hard `3/3`（100%）· 6 域全覆盖 |
+| **TSecBench 30 题多 Flag 集** | **90.31 / 100** | `25` 全解 + `1` 部分（`45` 次得分） | 多阶段长链路持续稳定得分 |
+
+> 官方基准看板实证截图与中英文完整评测记录见 👉 **[sec-agent-eval-notes#基准评测实绩](https://github.com/kid-evcyber/sec-agent-eval-notes#基准评测实绩)**
 
 ---
 
 ## Tech Stack | 常用技术栈
 
 - **Languages**: TypeScript · Node.js · Python · SQL · Shell
-- **Systems & Security**: Docker · SQLite · White-box Code Auditing · Security Benchmark Engineering · Multi-Agent Systems
+- **Systems & Security**: Docker · SQLite · White-box Code Auditing · Autonomous Security Agents · Security Benchmark Engineering
 
 ---
 
